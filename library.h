@@ -1,0 +1,6 @@
+#ifndef BAMSOL_CPP_ML_LIBRARY_H
+#define BAMSOL_CPP_ML_LIBRARY_H
+
+void hello();
+
+#endif // BAMSOL_CPP_ML_LIBRARY_H
